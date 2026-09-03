@@ -2,7 +2,7 @@
   <img src="https://cdn.prod.website-files.com/67127eed69ff4a051cdcecf3/69428a0a5e10b3238596cf9c_a14f635e2e0835454d6e9d3f54bb56a4_MichiLogo.jpg" width="600" alt="Architecture Diagram">
 
 <div align="center">
-  <p><b>A full-duplex speech LLM with ~75ms latency.</b></p>
+  <p><b>A full-duplex speech LLM with ~80ms latency.</b></p>
 </div>
 </p>
 
@@ -15,12 +15,16 @@ Unlike traditional serial pipelines (ASR → LLM → TTS), MichiAI can listen an
 
 [![Read the Blog Post](https://img.shields.io/badge/Blog_post_2-Beyond_ASR-ff7200?style=for-the-badge&logo=ghost)](https://ketsuilabs.io/blog/listen-head)
 
+
+[![Read the Blog Post](https://img.shields.io/badge/Blog_post_3-Natural_conversations-ff7200?style=for-the-badge&logo=ghost)](https://ketsuilabs.io/blog/natural-conversations)
+
+
 ## ⚡ Quick Specs
 
 | Feature | Specification |
 | :--- | :--- |
 | **Model Size** | 530M Parameters |
-| **Latency (TTFA)** | ~75ms (tested on RTX 4090) |
+| **Latency (TTFA)** | ~80ms (tested on RTX 4090) |
 | **Architecture** | Continuous Embeddings + Rectified Flow Matching |
 | **Base Backbone** | SmolLM-360m |
 | **Key Innovation** | No Coherence Loss / Single Step Decoding |
@@ -60,8 +64,8 @@ Despite being significantly smaller and trained on less data, MichiAI maintains 
 ## 🚀 Roadmap
 
 * [x] **Core Architecture:** Continuous Embeddings + Flow Matching implementation.
+* [X] **Conversational Tuning:** Training on specific dialogue datasets for better turn-taking.
 * [ ] **Scaling:** Implementing a larger LLM backbone.
-* [ ] **Conversational Tuning:** Training on specific dialogue datasets for better turn-taking.
 * [ ] **Multilingual Support:** Integrating non-English datasets.
 * [ ] **Hugging Face Space:** Launching a live interactive demo.
 * [ ] **Release API client** Release an API client to this repo
